@@ -4,11 +4,11 @@ For a general overview, installation instructions, and basic usage examples, ple
 
 ## Quick Navigation
 
-* [[Contributor's Guide]]: The essential guide for anyone who wants to contribute to the project. It details our development philosophy and workflow.
-* [[Project Roadmap]]: The long-term vision for the project, including planned features and new libraries to be ported.
-* [[jsmn-go Deep Dive|Deep Dive: 'jsmn-go' Parallel Parser]]: Technical details on the parallel JSON tokenizer's "Smart Chunking" algorithm.
-* [[tinyxml2-go Deep Dive|Deep Dive: 'tinyxml2-go' Architecture]]: An architectural look at the recursive DOM parser and its concurrency model.
-* [[stb-image-go Porting Plan|Deep Dive: stb-image-go Architecture and Porting Plan]]: The architectural blueprint for the pure-Go image decoder port.
+* [[Contributor's Guide]]
+* [[Project Roadmap]]
+* [[jsmn-go Deep Dive]]
+* [[tinyxml2-go Deep Dive]]
+* [[stb-image-go Porting Plan]]
 
 ## Library Status
 
