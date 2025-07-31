@@ -1,5 +1,3 @@
-# Deep Dive: The `jsmn-go` Parallel Parser
-
 The core innovation of the `jsmn-go` library is its `ParseParallel` function. This document provides a technical overview of its architecture and how it safely tokenizes large JSON payloads concurrently.
 
 ---
