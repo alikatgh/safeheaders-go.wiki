@@ -1,5 +1,3 @@
-# Welcome to the SafeHeaders-Go Wiki!
-
 This wiki provides in-depth documentation for developers and contributors to the **SafeHeaders-Go** project. Our mission is to create a collection of high-quality, pure-Go ports of popular single-header C libraries, enhanced with Go's native safety and concurrency features.
 
 For a general overview, installation instructions, and basic usage examples, please see our main repository **[README.md](https://github.com/alikatgh/safeheaders-go/blob/main/README.md)**.
